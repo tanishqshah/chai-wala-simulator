@@ -1,0 +1,15 @@
+# Godot 4 generated cache & exports
+.godot/
+build/
+*.exe
+*.pck
+*.console.exe
+*.translation
+export_credentials.cfg
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.swp
